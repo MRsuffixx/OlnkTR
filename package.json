@@ -32,8 +32,8 @@
   },
   "devDependencies": {
     "@olnktr/config": "workspace:*",
-    "prettier": "3.9.10",
-    "turbo": "2.11.10",
+    "prettier": "3.10.2",
+    "turbo": "2.11.14",
     "typescript": "~6.0.3"
   }
 }
