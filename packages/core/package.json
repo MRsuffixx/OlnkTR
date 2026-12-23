@@ -20,14 +20,14 @@
     "@olnktr/storage": "workspace:*",
     "@olnktr/types": "workspace:*",
     "@olnktr/validators": "workspace:*",
-    "file-type": "^22.3.0",
+    "file-type": "^22.4.0",
     "zod": "^4.6.7",
     "@olnktr/analytics": "workspace:*",
     "@olnktr/config": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "eslint": "^10.14.0",
+    "eslint": "^10.17.0",
     "pino": "^10.4.0",
     "typescript": "~6.0.3",
     "vitest": "^4.1.12"
